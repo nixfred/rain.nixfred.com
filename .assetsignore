@@ -1,0 +1,21 @@
+# Exclude version control and build artifacts
+.git
+.wrangler
+
+# Exclude environment and config files
+.env*
+wrangler.jsonc
+wrangler.toml
+
+# Exclude dependencies
+node_modules
+
+# Exclude documentation and development files
+*.md
+README.md
+
+# Exclude development dotfiles
+.gitignore
+.gitattributes
+.editorconfig
+.nojekyll
