@@ -8,6 +8,10 @@
 .env
 .env.*
 
+# Exclude Wrangler deploy config
+wrangler.jsonc
+wrangler.toml
+
 # Exclude dependencies
 node_modules/
 
